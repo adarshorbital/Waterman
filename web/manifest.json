@@ -1,11 +1,11 @@
 {
-    "name": "waterman_app",
-    "short_name": "waterman_app",
+    "name": "WaterMan",
+    "short_name": "WaterMan",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Control the WaterMan plant watering system over Bluetooth.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
